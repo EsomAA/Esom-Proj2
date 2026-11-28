@@ -1,3 +1,4 @@
+require('dotenv').config();
 const express = require('express');
 const mysql = require('mysql2');
 const cors = require('cors');
@@ -9,12 +10,11 @@ app.use(express.json());
 app.use(cors());
 
 const db = mysql.createPool({
-  host: 'webcourse.cs.nuim.ie',
-  user: 'u240268',
-  password: 'aiNai9ooquiz3ooN',
-  database: 'cs230_u240268'
-}).promise();  // promise-based execution
-
+  host: process.env.DB_HOST,
+  user: process.env.DB_USER,
+  password: process.env.DB_PASSWORD,
+  database: process.env.DB_NAME
+}).promise();
 console.log('SQL Connected');
 
 // Therapist Routes
