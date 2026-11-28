@@ -1,218 +1,91 @@
-\# Therapy Management System
+# Therapy Management System
 
+A full-stack web application for managing therapists, clients and
+therapy sessions, developed as a university project at Maynooth
+University.
 
+## Features
 
-\## Overview
+- Therapist, client and session management
+- React-based user interface
+- REST API built with Express.js
+- MySQL database integration
+- Environment-based database configuration
 
+## Tech Stack
 
+| Frontend          | Backend             | Database |
+|-------------------|---------------------|----------|
+| React, JavaScript | Node.js, Express.js | MySQL    |
 
-A full-stack web application designed to manage therapists, clients and therapy sessions through a centralised interface.
+## Project Structure
 
-
-
-Developed as a university project to demonstrate full-stack development, REST API integration and relational database management.
-
-
-
-\## Features
-
-
-
-\- Therapist management
-
-\- Client management
-
-\- Therapy session management
-
-\- React-based user interface
-
-\- REST API built with Express.js
-
-\- MySQL database integration
-
-\- Environment-based database configuration
-
-
-
-\## Technologies Used
-
-
-
-| Technology | Purpose |
-
-|---|---|
-
-| React | Frontend development |
-
-| JavaScript | Application logic |
-
-| Node.js | Backend runtime |
-
-| Express.js | REST API development |
-
-| MySQL | Relational database |
-
-| dotenv | Environment configuration |
-
-| Git | Version control |
-
-
-
-\## Project Structure
-
-
-
-```text
-
+``` text
 Esom-Proj2/
-
 ├── backend/
-
 │   ├── server.js
-
 │   ├── .env.example
-
-│   ├── package.json
-
-│   └── package-lock.json
-
-├── therapy1/
-
-│   ├── public/
-
-│   ├── src/
-
-│   │   ├── App.js
-
-│   │   ├── ClientPage.js
-
-│   │   ├── TherapistPage.js
-
-│   │   ├── SessionPage.js
-
-│   │   └── index.js
-
 │   └── package.json
-
+├── therapy1/
+│   ├── public/
+│   ├── src/
+│   └── package.json
 ├── .gitignore
-
 └── README.md
-
 ```
 
+## Getting Started
 
+### Clone the repository
 
-\## Installation and Setup
-
-
-
-Clone the repository:
-
-
-
-```bash
-
+``` bash
 git clone https://github.com/EsomAA/Esom-Proj2.git
-
 cd Esom-Proj2
-
 ```
 
+### Backend
 
-
-\### Backend
-
-
-
-```bash
-
+``` bash
 cd backend
-
-npm install
-
+npm ci
 ```
 
+Create a `.env` file using `.env.example` as a reference and supply
+valid MySQL credentials. Start the server:
 
-
-Create a `.env` file using `.env.example` as a reference and provide valid MySQL database credentials.
-
-
-
-Start the backend:
-
-
-
-```bash
-
+``` bash
 node server.js
-
 ```
 
+The backend runs at `http://localhost:5001`.
 
-
-The backend runs on `http://localhost:5001`.
-
-
-
-\### Frontend
-
-
+### Frontend
 
 Open a separate terminal from the project root:
 
-
-
-```bash
-
+``` bash
 cd therapy1
-
-npm install
-
+npm ci
 npm start
-
 ```
 
+The frontend runs at `http://localhost:3000`.
 
+## Database Requirements
 
-The frontend runs on `http://localhost:3000`.
+A compatible MySQL database with therapist, client and session tables is
+required. The frontend has been tested locally, but full database
+functionality has not been verified due to an authentication issue with
+the original university database.
 
+## Future Improvements
 
+- Responsive interface
+- User authentication and input validation
+- Local database setup with sample data
+- Automated testing
 
-\## Database Requirements
+## Author
 
-
-
-The application requires a configured MySQL database containing the relevant therapist, client and session tables.
-
-
-
-The original university database is currently unavailable to the application due to an authentication issue. A compatible database must be configured for full functionality.
-
-
-
-\## Future Improvements
-
-
-
-\- Improved user interface and responsive design
-
-\- User authentication and role-based access
-
-\- Input validation and error handling
-
-\- Local database setup with sample data
-
-\- Automated testing
-
-
-
-\## Author
-
-
-
-Esom Agumadu
-
-
-
-Computer Science and Software Engineering — Maynooth University.
-
+**Esom Agumadu** — Computer Science and Software Engineering, Maynooth
+University.
